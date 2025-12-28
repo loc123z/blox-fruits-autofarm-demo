@@ -27,10 +27,32 @@ Script tự động farm cho game Roblox Blox Fruits.
 
 ## 🚀 Cách sử dụng
 
-1. **Mở Roblox** và vào game **Blox Fruits**
-2. **Mở Roblox Executor** (Synapse X, Script-Ware, Krnl, etc.)
-3. **Copy** nội dung file `.lua` và **paste** vào executor
+### Cách 1: Load trực tiếp từ GitHub (Khuyến nghị)
+
+**Script Nâng cao:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/loc123z/blox-fruits-autofarm-demo/main/BloxFruits_AutoFarm_Advanced.lua"))()
+```
+
+**Script Cơ bản:**
+```lua
+loadstring(game:HttpGet("https://raw.githubusercontent.com/loc123z/blox-fruits-autofarm-demo/main/BloxFruits_AutoFarm.lua"))()
+```
+
+**Cách dùng:**
+1. Mở Roblox và vào game **Blox Fruits**
+2. Mở **Roblox Executor** (Synapse X, Script-Ware, Krnl, etc.)
+3. **Copy** dòng code trên và **paste** vào executor
 4. Nhấn **Execute/Run**
+
+### Cách 2: Copy code trực tiếp
+
+1. **Mở link**: https://github.com/loc123z/blox-fruits-autofarm-demo/blob/main/BloxFruits_AutoFarm_Advanced.lua
+2. **Click nút "Raw"** để xem code thuần
+3. **Copy toàn bộ code** (Ctrl+A, Ctrl+C)
+4. **Paste** vào executor và **Execute**
+
+📖 Xem hướng dẫn chi tiết tại [HOW_TO_USE.md](HOW_TO_USE.md)
 
 ## ⌨️ Commands trong game
 
